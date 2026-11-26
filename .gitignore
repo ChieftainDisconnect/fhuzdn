@@ -1,0 +1,98 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+.pytest_cache/
+
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE specific files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Logs
+*.log
+
+# API keys and secrets (just in case)
+.env.local
+.env.production
+config/secrets.json
+secrets.json
+
+# OpenAPI files
+openapi_old.yml
+openapi_new.yml
+
+#internal files
+SDK_UPDATE_INSTRUCTIONS.md
+
+# Note: Internal development files are excluded from the repository 
+# Ad-hoc test environments. This project builds with setup.py/pyproject and
+# does not use uv; a uv.lock here only ever records somebody's local tooling.
+uv.lock
